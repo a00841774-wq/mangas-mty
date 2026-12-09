@@ -234,7 +234,7 @@ const S=[
   b:[[1,"8742","8743"],[2,"8752","8753"],[3,"8750","8751"]]}
 ];
 /* Para marcar: "naruto-3", "jojo4-12", etc. */
-const SOLD=new Set([]);
+const SOLD=new Set(["csm-2","csm-4"]);
 const HELD=new Set([]);
 const items=[];S.forEach(s=>s.b.forEach(([v,f,bk])=>items.push({key:s.id+"-"+v,s,v,f,bk})));
 const $=id=>document.getElementById(id);
